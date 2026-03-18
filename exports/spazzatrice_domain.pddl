@@ -1,4 +1,4 @@
-(define (domain amsa_pulizia_strade-domain)
+(define (domain pulizia_strade-domain)
  (:requirements :strips :typing :negative-preconditions :numeric-fluents)
  (:types zone spazzatrice)
  (:predicates 

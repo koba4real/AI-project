@@ -1,5 +1,5 @@
-(define (problem amsa_pulizia_strade-problem)
- (:domain amsa_pulizia_strade-domain)
+(define (problem pulizia_strade-problem)
+ (:domain pulizia_strade-domain)
  (:objects
    z1 z2 z3 z4 z5 z6 z7 z8 z9 z10 z11 z12 - zone
    spaz1 spaz2 spaz3 - spazzatrice
