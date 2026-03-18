@@ -1,5 +1,8 @@
 # Arithmetic Analysis of the Street Sweeping Planning Problem
 
+> Note: the canonical project baseline is the notebook model in `spazzatrice_amsa.ipynb`, which uses `QUOTA_SETTIMANALE = 40`.
+> This markdown analyzes an earlier exploratory variant with a 49h weekly quota and should be read as a separate what-if study, not as the current baseline implementation.
+
 ## 1. Problem Overview
 
 The AMSA street sweeping problem models a fleet of **3 street sweepers** (spazzatrici) that must clean **12 urban zones** within a single weekly planning horizon. Each sweeper is subject to two coupled resource constraints: a **weekly hour budget** and a **cumulative motor-hour threshold** that triggers mandatory maintenance.
