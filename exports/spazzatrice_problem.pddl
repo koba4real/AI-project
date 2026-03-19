@@ -5,7 +5,7 @@
    spaz1 spaz2 spaz3 - spazzatrice
  )
  (:init
-              (= (ore_motore spaz1) 90)
+              (= (ore_motore spaz1) 10)
               (= (ore_motore spaz2) 75)
               (= (ore_motore spaz3) 88)
               (= (ore_necessarie z1) 5)
